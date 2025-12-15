@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aula 9: Missão Escola! Prontos para Sair!</title>
+    
+    <style>
+        /* Importando fontes do Google */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+        /* Estilos específicos para a aula, encapsulados pelo ID #apostila-aula-kids-9 */
+        #apostila-aula-kids-9 { 
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            color: #3a3a3a;
+            line-height: 1.7; 
+            background-color: #ffffff;
+            padding: 25px; 
+            border: 1px solid #e0e0e0;
+            border-radius: 10px; 
+            margin-bottom: 20px; 
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        #apostila-aula-kids-9 h1 { 
+            color: #27ae60; /* Verde "Siga/Ir" */
+            border-bottom: 4px solid #f39c12; /* Laranja Sol */
+            padding-bottom: 15px;
+            font-size: 28px; 
+            margin-top: 0; 
+            margin-bottom: 30px;
+            text-align: center;
+            font-family: 'Fredoka One', cursive;
+            letter-spacing: 1px;
+        }
+
+        #apostila-aula-kids-9 h2 { 
+            color: #16a085; /* Verde Água */
+            margin-top: 35px;
+            margin-bottom: 20px;
+            font-size: 24px; 
+            border-bottom: 2px solid #a3e4d7;
+            padding-bottom: 10px;
+            font-family: 'Fredoka One', cursive;
+        }
+
+        #apostila-aula-kids-9 h3 { 
+            color: #d35400; /* Laranja Escuro */
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 20px; 
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+
+        #apostila-aula-kids-9 h4 { 
+            color: #2ecc71;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 18px; 
+            font-weight: 600;
+        }
+
+        #apostila-aula-kids-9 table.vocab-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08); 
+            font-size: 14px;
+            border-radius: 8px;
+            overflow: hidden; 
+        }
+
+        #apostila-aula-kids-9 .vocab-table th, 
+        #apostila-aula-kids-9 .vocab-table td {
+            border: 1px solid #e0e0e0;
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        #apostila-aula-kids-9 .vocab-table th {
+            background-color: #27ae60;
+            color: white;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        #apostila-aula-kids-9 .vocab-table tr:nth-child(even) {
+            background-color: #eafaf1; /* Verde muito claro */
+        }
+
+        #apostila-aula-kids-9 .vocab-table tr:hover {
+            background-color: #d5f5e3;
+        }
+
+        #apostila-aula-kids-9 .nota-dica { 
+            background-color: #fef9e7; 
+            border-left: 5px solid #f39c12; 
+            padding: 15px; 
+            margin: 20px 0; 
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        #apostila-aula-kids-9 .nota-dica h4 {
+            color: #d35400;
+            margin-top: 0;
+            font-size: 17px; 
+            font-family: 'Fredoka One', cursive;
+        }
+
+        #apostila-aula-kids-9 .secao-pratica { 
+            background-color: #ebf5fb; 
+            border-left: 5px solid #3498db; 
+            padding: 20px; 
+            margin: 20px 0; 
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        #apostila-aula-kids-9 .secao-pratica h3 {
+            color: #2980b9; 
+            margin-top: 0;
+            font-size: 20px; 
+            font-family: 'Fredoka One', cursive;
+        }
+
+        #apostila-aula-kids-9 code, 
+        #apostila-aula-kids-9 .ipa-symbol { 
+            background-color: #f0e6ff;
+            padding: 2px 6px; 
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+            color: #8e44ad;
+            font-size: 0.95em;
+            border: 1px solid #d2b4de;
+        }
+
+        #apostila-aula-kids-9 .emoji-small { font-size: 1em; } 
+        #apostila-aula-kids-9 .emoji-medium { font-size: 1.3em; }
+        #apostila-aula-kids-9 .emoji-large { font-size: 1.6em; }
+
+        #apostila-aula-kids-9 .vocab-table .ipa-column {
+            font-family: 'Courier New', Courier, monospace;
+            color: #8e44ad; 
+            font-weight: bold;
+            font-size: 0.9em;
+            display: block; 
+            margin-bottom: 3px;
+            margin-top: 3px;
+        }
+        
+        #apostila-aula-kids-9 .ipa-phrase-block {
+            display: block; 
+            font-size: 0.85em;
+            margin-top: 4px; 
+            margin-bottom: 8px;
+        }
+        #apostila-aula-kids-9 .ipa-phrase-block code { 
+            background-color: #f0e6ff;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+            color: #8e44ad;
+            border: 1px solid #d2b4de;
+        }
+
+        #apostila-aula-kids-9 .example-word {
+            font-weight: bold;
+            color: #16a085; 
+            font-size: 1.1em;
+        }
+        
+        /* Estilo para a tradução nas tabelas */
+        #apostila-aula-kids-9 .translation-in-cell {
+            display: block;
+            font-size: 0.9em;
+            color: #555;
+            font-style: italic;
+            margin-top: 2px;
+            margin-bottom: 5px;
+        }
+
+        #apostila-aula-kids-9 .theme-intro-kids { 
+            background-color: #eafaf1; 
+            border: 2px dashed #27ae60; 
+            padding: 15px; 
+            margin-bottom: 25px; 
+            border-radius: 10px;
+            text-align: center;
+            font-style: italic;
+            font-size: 17px; 
+        }
+        #apostila-aula-kids-9 .theme-intro-kids p {
+            margin: 0;
+            color: #145a32; 
+        }
+
+        /* BOTOES DE ÁUDIO */
+        #apostila-aula-kids-9 .btn-container {
+            white-space: nowrap;
+            margin-top: 5px;
+            margin-bottom: 5px;
+            display: inline-block;
+        }
+
+        /* Botão Play Normal (Verde) */
+        #apostila-aula-kids-9 .play-btn { 
+            background-color: #2ecc71; /* Verde */
+            color: white !important; 
+            padding: 4px 10px; 
+            border: none;
+            border-radius: 20px; 
+            cursor: pointer;
+            font-size: 0.85em; 
+            margin-right: 5px; 
+            transition: background-color 0.2s;
+            display: inline-block; 
+        }
+        #apostila-aula-kids-9 .play-btn:hover {
+            background-color: #27ae60; 
+        }
+
+        /* Botão Play Lento (Laranja) */
+        #apostila-aula-kids-9 .slow-btn { 
+            background-color: #f39c12; 
+            color: white !important; 
+            padding: 4px 10px; 
+            border: none;
+            border-radius: 20px; 
+            cursor: pointer;
+            font-size: 0.85em; 
+            transition: background-color 0.2s;
+            display: inline-block; 
+        }
+        #apostila-aula-kids-9 .slow-btn:hover {
+            background-color: #e67e22; 
+        }
+
+        #apostila-aula-kids-9 .exercise-list {
+            list-style-type: none; 
+            padding-left: 0; 
+        }
+
+        #apostila-aula-kids-9 .exercise-list li {
+            margin-bottom: 15px;
+            padding-left: 25px; 
+            position: relative;
+        }
+
+        #apostila-aula-kids-9 .exercise-list li::before {
+            content: "🎒"; /* Emoji de mochila */
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 1.1em;
+            line-height: 1.7;
+        }
+
+        #apostila-aula-kids-9 p, 
+        #apostila-aula-kids-9 ul, 
+        #apostila-aula-kids-9 ol,
+        #apostila-aula-kids-9 li {
+            margin: 0 0 1em 0; 
+            padding: 0; 
+            font-size: 1em; 
+            line-height: 1.7; 
+        }
+        #apostila-aula-kids-9 ul ul, 
+        #apostila-aula-kids-9 ol ol,
+        #apostila-aula-kids-9 ul ol,
+        #apostila-aula-kids-9 ol ul { 
+            margin-left: 20px; 
+            margin-top: 0.5em; 
+        }
+        #apostila-aula-kids-9 .exercise-list {
+             margin-left: 0; 
+        }
+
+        #apostila-aula-kids-9 .character-portuguese-phonetics {
+            font-size: 0.9em; 
+            color: #2E7D32;
+            font-family: 'Poppins', sans-serif;
+            font-style: italic;
+            display: block; 
+            margin-top: 2px; 
+            margin-bottom: 2px; 
+        }
+        
+        #apostila-aula-kids-9 .vocab-table td .character-portuguese-phonetics {
+            display: block;
+            margin-bottom: 3px;
+        }
+
+        #apostila-aula-kids-9 .secao-pratica .exercise-list p,
+        #apostila-aula-kids-9 .secao-pratica .exercise-list li {
+            margin-bottom: 8px; 
+        }
+        #apostila-aula-kids-9 .secao-pratica .exercise-list .ipa-phrase-block {
+            margin-top: 2px; 
+            margin-bottom: 10px; 
+        }
+        #apostila-aula-kids-9 .dialogue {
+            border: 1px solid #aed6f1;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            background-color: #fbfdff;
+        }
+        #apostila-aula-kids-9 .dialogue p {
+            margin-bottom: 10px;
+        }
+        #apostila-aula-kids-9 .character {
+            font-weight: bold;
+            color: #1f618d;
+        }
+        #apostila-aula-kids-9 .teaching-section {
+            background-color: #eafaf1;
+            border-left: 5px solid #2ecc71;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        #apostila-aula-kids-9 .teaching-section h3 {
+            color: #27ae60;
+            margin-top: 0;
+            font-family: 'Fredoka One', cursive;
+        }
+        #apostila-aula-kids-9 .fill-in-blank {
+            display: inline-block;
+            width: 100px;
+            border-bottom: 2px solid #3498db;
+            margin: 0 5px;
+            vertical-align: bottom;
+        }
+    </style>
+</head>
+<body>
+
+<div id="apostila-aula-kids-9">
+    
+    <h1><span class="emoji-large">🎒</span> Aula 9: Missão Escola! Prontos para Sair! <span class="emoji-large">☀️</span><br />(Lesson 9: School Mission! Ready to Go!)</h1>
+
+    <!-- 1. SESSÃO DE INTRODUÇÃO -->
+    <div class="theme-intro-kids">
+        <p>Bom dia, super-aluno! ☀️ O sol já está lá fora e a escola nos espera! Mas antes, temos uma missão importante: nos vestir e preparar para o dia. Vamos aprender a falar sobre roupas, o clima e como nos preparar para sair!</p>
+    </div>
+
+    <!-- 2. OBJETIVOS DA AULA -->
+    <div class="nota-dica">
+        <h4><span class="emoji-small">💡</span> Para os Adultos: Objetivos da Aula</h4>
+        <ul>
+            <li><strong>Vocabulário de Vestuário:</strong> Ensinar nomes de peças de roupa (t-shirt, pants, socks, shoes, jacket).</li>
+            <li><strong>Rotina de Saída:</strong> Praticar comandos como "Get dressed", "Put on", "Take your bag".</li>
+            <li><strong>Clima e Decisão:</strong> Introduzir vocabulário de tempo (Sunny, Rainy, Cold) para ajudar na escolha da roupa.</li>
+            <li><strong>Verbos de Ação:</strong> Focar na diferença entre "Put on" (colocar) e "Wear" (vestir/usar).</li>
+        </ul>
+    </div>
+
+    <!-- 3. SESSÃO DE VOCABULÁRIO (10 LINHAS) -->
+    <h2><span class="emoji-medium">👕</span> Vocabulário: Roupas e Clima</h2>
+    <p>O que vamos vestir hoje? Vamos olhar o guarda-roupa!</p>
+
+    <table class="vocab-table">
+        <thead>
+            <tr>
+                <th>Inglês + Áudio</th>
+                <th>Tradução + Pronúncia</th>
+                <th>Inglês + Áudio</th>
+                <th>Tradução + Pronúncia</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <span class="example-word">T-shirt</span>
+                    <div class="btn-container">
+                        <button onclick="speak('T-shirt')" class="play-btn">▶️</button>
+                        <button onclick="speak('T-shirt', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Camiseta<code class="ipa-column">/ˈtiːʃɜːrt/</code><span class="character-portuguese-phonetics">(TÍ-SHÃRT)</span></td>
+                
+                <td>
+                    <span class="example-word">Pants</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Pants')" class="play-btn">▶️</button>
+                        <button onclick="speak('Pants', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Calças<code class="ipa-column">/pænts/</code><span class="character-portuguese-phonetics">(PÉNTS)</span></td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="example-word">Shorts</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Shorts')" class="play-btn">▶️</button>
+                        <button onclick="speak('Shorts', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Shorts / Bermudas<code class="ipa-column">/ʃɔːrts/</code><span class="character-portuguese-phonetics">(SHÓRTS)</span></td>
+                
+                <td>
+                    <span class="example-word">Skirt / Dress</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Skirt, dress')" class="play-btn">▶️</button>
+                        <button onclick="speak('Skirt, dress', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Saia / Vestido<code class="ipa-column">/skɜːrt/ /drɛs/</code><span class="character-portuguese-phonetics">(S-KÃRT / DRÉS)</span></td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="example-word">Socks</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Socks')" class="play-btn">▶️</button>
+                        <button onclick="speak('Socks', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Meias<code class="ipa-column">/sɒks/</code><span class="character-portuguese-phonetics">(SÓKS)</span></td>
+                
+                <td>
+                    <span class="example-word">Shoes</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Shoes')" class="play-btn">▶️</button>
+                        <button onclick="speak('Shoes', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Sapatos<code class="ipa-column">/ʃuːz/</code><span class="character-portuguese-phonetics">(SHÚS)</span></td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="example-word">Jacket</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Jacket')" class="play-btn">▶️</button>
+                        <button onclick="speak('Jacket', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Jaqueta<code class="ipa-column">/ˈdʒækɪt/</code><span class="character-portuguese-phonetics">(DJÉ-KET)</span></td>
+                
+                <td>
+                    <span class="example-word">Raincoat</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Raincoat')" class="play-btn">▶️</button>
+                        <button onclick="speak('Raincoat', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Capa de chuva<code class="ipa-column">/ˈreɪnkoʊt/</code><span class="character-portuguese-phonetics">(RÊIN-CÔUT)</span></td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="example-word">Sunny</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Sunny')" class="play-btn">▶️</button>
+                        <button onclick="speak('Sunny', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Ensolarado<code class="ipa-column">/ˈsʌni/</code><span class="character-portuguese-phonetics">(SÃ-NI)</span></td>
+                
+                <td>
+                    <span class="example-word">Rainy</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Rainy')" class="play-btn">▶️</button>
+                        <button onclick="speak('Rainy', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Chuvoso<code class="ipa-column">/ˈreɪni/</code><span class="character-portuguese-phonetics">(RÊI-NI)</span></td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="example-word">Cloudy</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Cloudy')" class="play-btn">▶️</button>
+                        <button onclick="speak('Cloudy', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Nublado<code class="ipa-column">/ˈklaʊdi/</code><span class="character-portuguese-phonetics">(CLÁU-DI)</span></td>
+                
+                <td>
+                    <span class="example-word">Windy</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Windy')" class="play-btn">▶️</button>
+                        <button onclick="speak('Windy', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Ventando<code class="ipa-column">/ˈwɪndi/</code><span class="character-portuguese-phonetics">(UÍN-DI)</span></td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="example-word">Backpack</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Backpack')" class="play-btn">▶️</button>
+                        <button onclick="speak('Backpack', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Mochila<code class="ipa-column">/ˈbækpæk/</code><span class="character-portuguese-phonetics">(BÉK-PÉK)</span></td>
+                
+                <td>
+                    <span class="example-word">Lunchbox</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Lunchbox')" class="play-btn">▶️</button>
+                        <button onclick="speak('Lunchbox', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Lancheira<code class="ipa-column">/lʌntʃ bɒks/</code><span class="character-portuguese-phonetics">(LÃNCH-BÓKS)</span></td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="example-word">Hot</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Hot')" class="play-btn">▶️</button>
+                        <button onclick="speak('Hot', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Quente<code class="ipa-column">/hɒt/</code><span class="character-portuguese-phonetics">(RÓT)</span></td>
+                
+                <td>
+                    <span class="example-word">Cold</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Cold')" class="play-btn">▶️</button>
+                        <button onclick="speak('Cold', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Frio<code class="ipa-column">/koʊld/</code><span class="character-portuguese-phonetics">(CÔULD)</span></td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="example-word">Put on</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Put on')" class="play-btn">▶️</button>
+                        <button onclick="speak('Put on', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Colocar/Vestir (ação)<code class="ipa-column">/pʊt ɒn/</code><span class="character-portuguese-phonetics">(PÚT ÓN)</span></td>
+                
+                <td>
+                    <span class="example-word">Wear</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Wear')" class="play-btn">▶️</button>
+                        <button onclick="speak('Wear', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Usar/Vestir (estado)<code class="ipa-column">/wɛər/</code><span class="character-portuguese-phonetics">(UÉR)</span></td>
+            </tr>
+            <tr>
+                <td>
+                    <span class="example-word">Uniform</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Uniform')" class="play-btn">▶️</button>
+                        <button onclick="speak('Uniform', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Uniforme<code class="ipa-column">/ˈjuːnɪfɔːrm/</code><span class="character-portuguese-phonetics">(IÚ-NI-FÓRM)</span></td>
+                
+                <td>
+                    <span class="example-word">Hat / Cap</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Hat, cap')" class="play-btn">▶️</button>
+                        <button onclick="speak('Hat, cap', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>Chapéu / Boné<code class="ipa-column">/hæt/ /kæp/</code><span class="character-portuguese-phonetics">(RÉT / KÉP)</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- NOVA SESSÃO: AULA DE GRAMÁTICA (VERBOS DE VESTIR) -->
+    <div class="teaching-section">
+        <h3><span class="emoji-medium">👔</span> Aula de Verbos: Vestindo-se</h3>
+        <p>Vamos aprender a diferença entre "colocar" e "usar"!</p>
+        <ul style="padding-left: 20px;">
+            <li><strong>Put on:</strong> Usamos quando estamos fazendo a ação de colocar a roupa. (Ex: "Put on your shoes!" - Coloque seus sapatos!)</li>
+            <li><strong>Wear:</strong> Usamos quando já estamos com a roupa. (Ex: "I wear a uniform at school." - Eu uso uniforme na escola.)</li>
+            <li><strong>Take off:</strong> Usamos para tirar a roupa. (Ex: "Take off your jacket." - Tire sua jaqueta.)</li>
+        </ul>
+    </div>
+
+    <!-- 4. SESSÃO DE FRASES (25 LINHAS, 2 COLUNAS) -->
+    <h2><span class="emoji-medium">📖</span> Nossas Frases da Rotina</h2>
+    <p>Pratique o diálogo abaixo: o pai/mãe dá as instruções e a criança responde.</p>
+
+    <table class="vocab-table">
+        <thead>
+            <tr>
+                <th style="width: 50%;">Guia (Pai/Mãe)</th>
+                <th style="width: 50%;">Pequeno (Criança)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 1 -->
+            <tr>
+                <td>
+                    <span class="example-word">Let's get dressed!</span>
+                    <span class="translation-in-cell">(Vamos nos vestir!)</span>
+                    <code class="ipa-column">/lɛts ɡɛt drɛst/</code>
+                    <span class="character-portuguese-phonetics">(LÉTS GUÉT DRÉST!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Let\'s get dressed!')" class="play-btn">▶️</button>
+                        <button onclick="speak('Let\'s get dressed!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">What should I wear?</span>
+                    <span class="translation-in-cell">(O que eu devo vestir?)</span>
+                    <code class="ipa-column">/wɒt ʃʊd aɪ wɛər/</code>
+                    <span class="character-portuguese-phonetics">(UÁT SHÚD ÁI UÉR?)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('What should I wear?')" class="play-btn">▶️</button>
+                        <button onclick="speak('What should I wear?', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 2 -->
+            <tr>
+                <td>
+                    <span class="example-word">Check the weather.</span>
+                    <span class="translation-in-cell">(Verifique o tempo.)</span>
+                    <code class="ipa-column">/tʃɛk ðə ˈwɛðər/</code>
+                    <span class="character-portuguese-phonetics">(TCHÉK DÃ UÉ-DER.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Check the weather.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Check the weather.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">Is it sunny?</span>
+                    <span class="translation-in-cell">(Está ensolarado?)</span>
+                    <code class="ipa-column">/ɪz ɪt ˈsʌni/</code>
+                    <span class="character-portuguese-phonetics">(IS IT SÃ-NI?)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Is it sunny?')" class="play-btn">▶️</button>
+                        <button onclick="speak('Is it sunny?', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 3 -->
+            <tr>
+                <td>
+                    <span class="example-word">Yes, it is hot.</span>
+                    <span class="translation-in-cell">(Sim, está quente.)</span>
+                    <code class="ipa-column">/jɛs ɪt ɪz hɒt/</code>
+                    <span class="character-portuguese-phonetics">(IÉS, IT IS RÓT.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Yes, it is hot.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Yes, it is hot.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">I will wear shorts.</span>
+                    <span class="translation-in-cell">(Vou usar shorts.)</span>
+                    <code class="ipa-column">/aɪ wɪl wɛər ʃɔːrts/</code>
+                    <span class="character-portuguese-phonetics">(ÁI UÍL UÉR SHÓRTS.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('I will wear shorts.')" class="play-btn">▶️</button>
+                        <button onclick="speak('I will wear shorts.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 4 -->
+            <tr>
+                <td>
+                    <span class="example-word">Put on your t-shirt.</span>
+                    <span class="translation-in-cell">(Coloque sua camiseta.)</span>
+                    <code class="ipa-column">/pʊt ɒn jɔːr ˈtiːʃɜːrt/</code>
+                    <span class="character-portuguese-phonetics">(PÚT ÓN IÓR TÍ-SHÃRT.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Put on your t-shirt.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Put on your t-shirt.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">The blue one?</span>
+                    <span class="translation-in-cell">(A azul?)</span>
+                    <code class="ipa-column">/ðə bluː wʌn/</code>
+                    <span class="character-portuguese-phonetics">(DÃ BLÚ UÂN?)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('The blue one?')" class="play-btn">▶️</button>
+                        <button onclick="speak('The blue one?', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 5 -->
+            <tr>
+                <td>
+                    <span class="example-word">Where are your socks?</span>
+                    <span class="translation-in-cell">(Onde estão suas meias?)</span>
+                    <code class="ipa-column">/wɛər ɑːr jɔːr sɒks/</code>
+                    <span class="character-portuguese-phonetics">(UÉR ÁR IÓR SÓKS?)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Where are your socks?')" class="play-btn">▶️</button>
+                        <button onclick="speak('Where are your socks?', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">In the drawer.</span>
+                    <span class="translation-in-cell">(Na gaveta.)</span>
+                    <code class="ipa-column">/ɪn ðə drɔːr/</code>
+                    <span class="character-portuguese-phonetics">(IN DÃ DRÓR.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('In the drawer.')" class="play-btn">▶️</button>
+                        <button onclick="speak('In the drawer.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 6 -->
+            <tr>
+                <td>
+                    <span class="example-word">Put on your socks.</span>
+                    <span class="translation-in-cell">(Coloque suas meias.)</span>
+                    <code class="ipa-column">/pʊt ɒn jɔːr sɒks/</code>
+                    <span class="character-portuguese-phonetics">(PÚT ÓN IÓR SÓKS.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Put on your socks.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Put on your socks.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">One, two! Done.</span>
+                    <span class="translation-in-cell">(Um, dois! Pronto.)</span>
+                    <code class="ipa-column">/wʌn tuː dʌn/</code>
+                    <span class="character-portuguese-phonetics">(UÂN, TÚ! DÂN.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('One, two! Done.')" class="play-btn">▶️</button>
+                        <button onclick="speak('One, two! Done.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 7 -->
+            <tr>
+                <td>
+                    <span class="example-word">Put on your shoes.</span>
+                    <span class="translation-in-cell">(Coloque seus sapatos.)</span>
+                    <code class="ipa-column">/pʊt ɒn jɔːr ʃuːz/</code>
+                    <span class="character-portuguese-phonetics">(PÚT ÓN IÓR SHÚS.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Put on your shoes.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Put on your shoes.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">My white sneakers?</span>
+                    <span class="translation-in-cell">(Meus tênis brancos?)</span>
+                    <code class="ipa-column">/maɪ waɪt ˈsniːkərz/</code>
+                    <span class="character-portuguese-phonetics">(MÁI UÁIT S-NÍ-KERS?)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('My white sneakers?')" class="play-btn">▶️</button>
+                        <button onclick="speak('My white sneakers?', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 8 -->
+            <tr>
+                <td>
+                    <span class="example-word">Yes, tie your laces.</span>
+                    <span class="translation-in-cell">(Sim, amarre os cadarços.)</span>
+                    <code class="ipa-column">/jɛs taɪ jɔːr ˈleɪsɪz/</code>
+                    <span class="character-portuguese-phonetics">(IÉS, TÁI IÓR LÊI-CES.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Yes, tie your laces.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Yes, tie your laces.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">I need help.</span>
+                    <span class="translation-in-cell">(Preciso de ajuda.)</span>
+                    <code class="ipa-column">/aɪ niːd hɛlp/</code>
+                    <span class="character-portuguese-phonetics">(ÁI NÍD RÉLP.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('I need help.')" class="play-btn">▶️</button>
+                        <button onclick="speak('I need help.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 9 -->
+            <tr>
+                <td>
+                    <span class="example-word">Comb your hair.</span>
+                    <span class="translation-in-cell">(Penteie seu cabelo.)</span>
+                    <code class="ipa-column">/koʊm jɔːr hɛər/</code>
+                    <span class="character-portuguese-phonetics">(CÔUM IÓR RÉR.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Comb your hair.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Comb your hair.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">Ouch! It's tangled.</span>
+                    <span class="translation-in-cell">(Ai! Está embaraçado.)</span>
+                    <code class="ipa-column">/aʊtʃ ɪts ˈtæŋɡəld/</code>
+                    <span class="character-portuguese-phonetics">(ÁUCH! ITS TÉN-GOLD.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Ouch! It\'s tangled.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Ouch! It\'s tangled.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 10 -->
+            <tr>
+                <td>
+                    <span class="example-word">Look in the mirror.</span>
+                    <span class="translation-in-cell">(Olhe no espelho.)</span>
+                    <code class="ipa-column">/lʊk ɪn ðə ˈmɪrər/</code>
+                    <span class="character-portuguese-phonetics">(LÚK IN DÃ MÍ-ROR.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Look in the mirror.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Look in the mirror.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">I look handsome/pretty!</span>
+                    <span class="translation-in-cell">(Estou bonito/bonita!)</span>
+                    <code class="ipa-column">/aɪ lʊk ˈhænsəm/ˈprɪti/</code>
+                    <span class="character-portuguese-phonetics">(ÁI LÚK RÉN-SOM / PRÍ-TI!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('I look handsome!')" class="play-btn">▶️</button>
+                        <button onclick="speak('I look handsome!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 11 -->
+            <tr>
+                <td>
+                    <span class="example-word">Get your backpack.</span>
+                    <span class="translation-in-cell">(Pegue sua mochila.)</span>
+                    <code class="ipa-column">/ɡɛt jɔːr ˈbækpæk/</code>
+                    <span class="character-portuguese-phonetics">(GUÉT IÓR BÉK-PÉK.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Get your backpack.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Get your backpack.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">Here it is.</span>
+                    <span class="translation-in-cell">(Aqui está.)</span>
+                    <code class="ipa-column">/hɪər ɪt ɪz/</code>
+                    <span class="character-portuguese-phonetics">(RÍR IT IS.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Here it is.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Here it is.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 12 -->
+            <tr>
+                <td>
+                    <span class="example-word">Get your lunchbox.</span>
+                    <span class="translation-in-cell">(Pegue sua lancheira.)</span>
+                    <code class="ipa-column">/ɡɛt jɔːr lʌntʃ bɒks/</code>
+                    <span class="character-portuguese-phonetics">(GUÉT IÓR LÃNCH-BÓKS.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Get your lunchbox.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Get your lunchbox.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">Yummy lunch!</span>
+                    <span class="translation-in-cell">(Almoço delicioso!)</span>
+                    <code class="ipa-column">/ˈjʌmi lʌntʃ/</code>
+                    <span class="character-portuguese-phonetics">(IÂ-MI LÃNCH!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Yummy lunch!')" class="play-btn">▶️</button>
+                        <button onclick="speak('Yummy lunch!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 13 -->
+            <tr>
+                <td>
+                    <span class="example-word">Do you have water?</span>
+                    <span class="translation-in-cell">(Você tem água?)</span>
+                    <code class="ipa-column">/duː juː hæv ˈwɔːtər/</code>
+                    <span class="character-portuguese-phonetics">(DÚ IÚ RÉV UÓ-TÃR?)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Do you have water?')" class="play-btn">▶️</button>
+                        <button onclick="speak('Do you have water?', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">Yes, in my bag.</span>
+                    <span class="translation-in-cell">(Sim, na minha mochila.)</span>
+                    <code class="ipa-column">/jɛs ɪn maɪ bæɡ/</code>
+                    <span class="character-portuguese-phonetics">(IÉS, IN MÁI BÉG.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Yes, in my bag.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Yes, in my bag.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 14 -->
+            <tr>
+                <td>
+                    <span class="example-word">Is it cold outside?</span>
+                    <span class="translation-in-cell">(Está frio lá fora?)</span>
+                    <code class="ipa-column">/ɪz ɪt koʊld ˌaʊtˈsaɪd/</code>
+                    <span class="character-portuguese-phonetics">(IS IT CÔULD ÁUT-SÁID?)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Is it cold outside?')" class="play-btn">▶️</button>
+                        <button onclick="speak('Is it cold outside?', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">No, it's not cold.</span>
+                    <span class="translation-in-cell">(Não, não está frio.)</span>
+                    <code class="ipa-column">/noʊ ɪts nɒt koʊld/</code>
+                    <span class="character-portuguese-phonetics">(NÔU, ITS NÓT CÔULD.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('No, it\'s not cold.')" class="play-btn">▶️</button>
+                        <button onclick="speak('No, it\'s not cold.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 15 -->
+            <tr>
+                <td>
+                    <span class="example-word">Are you ready?</span>
+                    <span class="translation-in-cell">(Você está pronto?)</span>
+                    <code class="ipa-column">/ɑːr juː ˈrɛdi/</code>
+                    <span class="character-portuguese-phonetics">(ÁR IÚ RÉ-DI?)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Are you ready?')" class="play-btn">▶️</button>
+                        <button onclick="speak('Are you ready?', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">Yes, I'm ready!</span>
+                    <span class="translation-in-cell">(Sim, estou pronto!)</span>
+                    <code class="ipa-column">/jɛs aɪm ˈrɛdi/</code>
+                    <span class="character-portuguese-phonetics">(IÉS, ÁIM RÉ-DI!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Yes, I\'m ready!')" class="play-btn">▶️</button>
+                        <button onclick="speak('Yes, I\'m ready!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 16 -->
+            <tr>
+                <td>
+                    <span class="example-word">Open the door.</span>
+                    <span class="translation-in-cell">(Abra a porta.)</span>
+                    <code class="ipa-column">/ˈoʊpən ðə dɔːr/</code>
+                    <span class="character-portuguese-phonetics">(ÔU-PEN DA DÓR.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Open the door.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Open the door.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">Let's go!</span>
+                    <span class="translation-in-cell">(Vamos!)</span>
+                    <code class="ipa-column">/lɛts ɡoʊ/</code>
+                    <span class="character-portuguese-phonetics">(LÉTS GÔU!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Let\'s go!')" class="play-btn">▶️</button>
+                        <button onclick="speak('Let\'s go!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 17 -->
+            <tr>
+                <td>
+                    <span class="example-word">Walk to the car.</span>
+                    <span class="translation-in-cell">(Caminhe até o carro.)</span>
+                    <code class="ipa-column">/wɔːk tuː ðə kɑːr/</code>
+                    <span class="character-portuguese-phonetics">(UÓK TÚ DA CÁR.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Walk to the car.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Walk to the car.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">I am fast!</span>
+                    <span class="translation-in-cell">(Eu sou rápido!)</span>
+                    <code class="ipa-column">/aɪ æm fæst/</code>
+                    <span class="character-portuguese-phonetics">(ÁI ÉM FÉST!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('I am fast!')" class="play-btn">▶️</button>
+                        <button onclick="speak('I am fast!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 18 -->
+            <tr>
+                <td>
+                    <span class="example-word">Get in the car.</span>
+                    <span class="translation-in-cell">(Entre no carro.)</span>
+                    <code class="ipa-column">/ɡɛt ɪn ðə kɑːr/</code>
+                    <span class="character-portuguese-phonetics">(GUÉT IN DA CÁR.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Get in the car.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Get in the car.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">I am in.</span>
+                    <span class="translation-in-cell">(Eu entrei.)</span>
+                    <code class="ipa-column">/aɪ æm ɪn/</code>
+                    <span class="character-portuguese-phonetics">(ÁI ÉM IN.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('I am in.')" class="play-btn">▶️</button>
+                        <button onclick="speak('I am in.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 19 -->
+            <tr>
+                <td>
+                    <span class="example-word">Seatbelt on?</span>
+                    <span class="translation-in-cell">(Cinto colocado?)</span>
+                    <code class="ipa-column">/ˈsiːtbɛlt ɒn/</code>
+                    <span class="character-portuguese-phonetics">(SÍT-BÉLT ÓN?)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Seatbelt on?')" class="play-btn">▶️</button>
+                        <button onclick="speak('Seatbelt on?', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">Click! Yes.</span>
+                    <span class="translation-in-cell">(Click! Sim.)</span>
+                    <code class="ipa-column">/klɪk jɛs/</code>
+                    <span class="character-portuguese-phonetics">(CLIQUE! IÉS.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Click! Yes.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Click! Yes.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 20 -->
+            <tr>
+                <td>
+                    <span class="example-word">We are going to school.</span>
+                    <span class="translation-in-cell">(Vamos para a escola.)</span>
+                    <code class="ipa-column">/wiː ɑːr ˈɡoʊɪŋ tuː skuːl/</code>
+                    <span class="character-portuguese-phonetics">(UÍ ÁR GÔU-IN TÚ S-KÚL.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('We are going to school.')" class="play-btn">▶️</button>
+                        <button onclick="speak('We are going to school.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">I like school.</span>
+                    <span class="translation-in-cell">(Eu gosto da escola.)</span>
+                    <code class="ipa-column">/aɪ laɪk skuːl/</code>
+                    <span class="character-portuguese-phonetics">(ÁI LÁIK S-KÚL.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('I like school.')" class="play-btn">▶️</button>
+                        <button onclick="speak('I like school.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 21 -->
+            <tr>
+                <td>
+                    <span class="example-word">Don't forget your bag.</span>
+                    <span class="translation-in-cell">(Não esqueça sua mochila.)</span>
+                    <code class="ipa-column">/doʊnt fərˈɡɛt jɔːr bæɡ/</code>
+                    <span class="character-portuguese-phonetics">(DÔUNT FOR-GÉT IÓR BÉG.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Don\'t forget your bag.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Don\'t forget your bag.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">I have it.</span>
+                    <span class="translation-in-cell">(Eu estou com ela.)</span>
+                    <code class="ipa-column">/aɪ hæv ɪt/</code>
+                    <span class="character-portuguese-phonetics">(ÁI RÉV IT.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('I have it.')" class="play-btn">▶️</button>
+                        <button onclick="speak('I have it.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 22 -->
+            <tr>
+                <td>
+                    <span class="example-word">Say hello to teacher.</span>
+                    <span class="translation-in-cell">(Diga olá para a professora.)</span>
+                    <code class="ipa-column">/seɪ hɛˈloʊ tuː ˈtiːtʃər/</code>
+                    <span class="character-portuguese-phonetics">(SÊI RE-LÔU TÚ TÍ-TCHER.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Say hello to teacher.')" class="play-btn">▶️</button>
+                        <button onclick="speak('Say hello to teacher.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">Hello teacher!</span>
+                    <span class="translation-in-cell">(Olá professora!)</span>
+                    <code class="ipa-column">/hɛˈloʊ ˈtiːtʃər/</code>
+                    <span class="character-portuguese-phonetics">(RE-LÔU TÍ-TCHER!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Hello teacher!')" class="play-btn">▶️</button>
+                        <button onclick="speak('Hello teacher!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 23 -->
+            <tr>
+                <td>
+                    <span class="example-word">Have a good day!</span>
+                    <span class="translation-in-cell">(Tenha um bom dia!)</span>
+                    <code class="ipa-column">/hæv ə ɡʊd deɪ/</code>
+                    <span class="character-portuguese-phonetics">(RÉV A GÚD DÊI!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Have a good day!')" class="play-btn">▶️</button>
+                        <button onclick="speak('Have a good day!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">Bye bye, Mommy!</span>
+                    <span class="translation-in-cell">(Tchau tchau, mamãe!)</span>
+                    <code class="ipa-column">/baɪ baɪ ˈmɒmi/</code>
+                    <span class="character-portuguese-phonetics">(BÁI BÁI, MÓ-MI!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('Bye bye, Mommy!')" class="play-btn">▶️</button>
+                        <button onclick="speak('Bye bye, Mommy!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 24 -->
+            <tr>
+                <td>
+                    <span class="example-word">See you later.</span>
+                    <span class="translation-in-cell">(Te vejo mais tarde.)</span>
+                    <code class="ipa-column">/siː juː ˈleɪtər/</code>
+                    <span class="character-portuguese-phonetics">(SÍ IÚ LÊI-TÃR.)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('See you later.')" class="play-btn">▶️</button>
+                        <button onclick="speak('See you later.', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">See you later!</span>
+                    <span class="translation-in-cell">(Te vejo mais tarde!)</span>
+                    <code class="ipa-column">/siː juː ˈleɪtər/</code>
+                    <span class="character-portuguese-phonetics">(SÍ IÚ LÊI-TÃR!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('See you later!')" class="play-btn">▶️</button>
+                        <button onclick="speak('See you later!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+            <!-- 25 -->
+            <tr>
+                <td>
+                    <span class="example-word">I love you!</span>
+                    <span class="translation-in-cell">(Eu te amo!)</span>
+                    <code class="ipa-column">/aɪ lʌv juː/</code>
+                    <span class="character-portuguese-phonetics">(ÁI LÃV IÚ!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('I love you!')" class="play-btn">▶️</button>
+                        <button onclick="speak('I love you!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+                <td>
+                    <span class="example-word">I love you too!</span>
+                    <span class="translation-in-cell">(Eu te amo também!)</span>
+                    <code class="ipa-column">/aɪ lʌv juː tuː/</code>
+                    <span class="character-portuguese-phonetics">(ÁI LÃV IÚ TÚ!)</span>
+                    <div class="btn-container">
+                        <button onclick="speak('I love you too!')" class="play-btn">▶️</button>
+                        <button onclick="speak('I love you too!', true)" class="slow-btn">🐢</button>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 5. SESSÃO DE DIÁLOGOS -->
+    <h2><span class="emoji-medium">💬</span> Conversa de Manhã</h2>
+    <p>Vamos ver como é a conversa antes de sair de casa?</p>
+
+    <h3>Diálogo 1: O que vestir?</h3>
+    <div class="dialogue">
+        <p>
+            <span class="character">Lina:</span> Mom, is it raining? 
+            <button onclick="speak('Mom, is it raining?')" class="play-btn">▶️</button>
+            <button onclick="speak('Mom, is it raining?', true)" class="slow-btn">🐢</button>
+            (Mãe, está chovendo?)<br>
+            <span class="ipa-phrase-block"><code>/mɒm ɪz ɪt ˈreɪnɪŋ/</code></span>
+        </p>
+
+        <p>
+            <span class="character">Mamãe:</span> No, Lina. It's sunny and hot! 
+            <button onclick="speak('No, Lina. It\'s sunny and hot!')" class="play-btn">▶️</button>
+            <button onclick="speak('No, Lina. It\'s sunny and hot!', true)" class="slow-btn">🐢</button>
+            (Não, Lina. Está ensolarado e quente!)<br>
+            <span class="ipa-phrase-block"><code>/noʊ ˈliːnə ɪts ˈsʌni ænd hɒt/</code></span>
+        </p>
+        
+        <p>
+            <span class="character">Lina:</span> Okay! I will wear my pink dress. 
+            <button onclick="speak('Okay! I will wear my pink dress.')" class="play-btn">▶️</button>
+            <button onclick="speak('Okay! I will wear my pink dress.', true)" class="slow-btn">🐢</button>
+            (Ok! Vou usar meu vestido rosa.)<br>
+            <span class="ipa-phrase-block"><code>/oʊˈkeɪ aɪ wɪl wɛər maɪ pɪŋk drɛs/</code></span>
+        </p>
+    </div>
+
+    <h3>Diálogo 2: Depressa!</h3>
+    <div class="dialogue">
+        <p>
+            <span class="character">Papai:</span> Leo, hurry up! We are late! 
+            <button onclick="speak('Leo, hurry up! We are late!')" class="play-btn">▶️</button>
+            <button onclick="speak('Leo, hurry up! We are late!', true)" class="slow-btn">🐢</button>
+            (Leo, depressa! Estamos atrasados!)<br>
+            <span class="ipa-phrase-block"><code>/ˈliːoʊ ˈhɜːri ʌp wiː ɑːr leɪt/</code></span>
+        </p>
+        
+        <p>
+            <span class="character">Leo:</span> Wait! I can't find my shoes! 
+            <button onclick="speak('Wait! I can\'t find my shoes!')" class="play-btn">▶️</button>
+            <button onclick="speak('Wait! I can\'t find my shoes!', true)" class="slow-btn">🐢</button>
+            (Espere! Não consigo achar meus sapatos!)<br>
+            <span class="ipa-phrase-block"><code>/weɪt aɪ kɑːnt faɪnd maɪ ʃuːz/</code></span>
+        </p>
+
+        <p>
+            <span class="character">Papai:</span> Look under your bed. 
+            <button onclick="speak('Look under your bed.')" class="play-btn">▶️</button>
+            <button onclick="speak('Look under your bed.', true)" class="slow-btn">🐢</button>
+            (Olhe embaixo da sua cama.)<br>
+            <span class="ipa-phrase-block"><code>/lʊk ˈʌndər jɔːr bɛd/</code></span>
+        </p>
+    </div>
+
+    <!-- 6. DICA DE PRONÚNCIA -->
+    <div class="nota-dica">
+        <h4><span class="emoji-small">🗣️</span> Dica de Pronúncia: O som do "W"</h4>
+        <p>O "W" em inglês tem som de "U", como se você estivesse fazendo um biquinho para assobiar. Vamos praticar?</p>
+        <ul>
+            <li>
+                <span class="example-word">Wear</span> <span class="ipa-symbol">/wɛər/</span> (UÉR - Vestir/Usar) 
+                <button onclick="speak('Wear')" class="play-btn">▶️</button>
+            </li>
+            <li>
+                <span class="example-word">Weather</span> <span class="ipa-symbol">/ˈwɛðər/</span> (UÉ-DER - Clima) 
+                <button onclick="speak('Weather')" class="play-btn">▶️</button>
+            </li>
+             <li>
+                <span class="example-word">Water</span> <span class="ipa-symbol">/ˈwɔːtər/</span> (UÓ-TÃR - Água) 
+                <button onclick="speak('Water')" class="play-btn">▶️</button>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 7. VAMOS BRINCAR -->
+    <div class="secao-pratica">
+        <h3>Vamos Brincar e Aprender! 🎉</h3>
+        <h4>Detetive do Clima (The Weather Detective)</h4>
+        <p>Um de vocês olha pela janela (ou finge!) e diz como está o tempo. O outro tem que correr e pegar a peça de roupa certa para aquele clima!</p>
+        
+        <ul class="exercise-list">
+            <li>
+                <p>Detetive diz: "It is <span class="example-word">cold</span>!" (Está frio!)
+                    <button onclick="speak('It is cold!')" class="play-btn">▶️</button>
+                    <br>
+                    (Criança corre e pega um casaco ou calça!)
+                </p>
+            </li>
+            <li>
+                <p>Detetive diz: "It is <span class="example-word">rainy</span>!" (Está chovendo!)
+                    <button onclick="speak('It is rainy!')" class="play-btn">▶️</button>
+                    <br>
+                    (Criança corre e pega um guarda-chuva ou botas!)
+                </p>
+            </li>
+            <li>
+                <p>Detetive diz: "It is <span class="example-word">hot</span>!" (Está quente!)
+                    <button onclick="speak('It is hot!')" class="play-btn">▶️</button>
+                    <br>
+                    (Criança corre e pega uma camiseta ou shorts!)
+                </p>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 8. PARABÉNS -->
+    <h3>Parabéns, Super Aluno! 🏆</h3>
+    <p>Missão cumprida! Você está vestido, arrumado e pronto para aprender. Você já sabe escolher suas roupas em inglês dependendo do clima. Tenha um ótimo dia na escola!</p>
+    <p><strong>Agora, que tal praticar mais?</strong> No seu material de atividades extras, você encontrará desenhos de roupas para <strong>colorir</strong> 🎨 e ligar ao clima certo. Vá fazer suas atividades enquanto o papai/mamãe prepara a próxima aventura! Até a próxima aula!</p>
+</div>
+
+<!-- Script para fazer o botão de áudio Inline funcionar -->
+<script>
+    function speak(text, slow = false) {
+        if ('speechSynthesis' in window) {
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
+            if (slow) {
+                utterance.rate = 0.6; // Velocidade mais lenta
+            } else {
+                utterance.rate = 1; // Velocidade normal
+            }
+            
+            // Tenta selecionar uma voz em inglês
+            const voices = window.speechSynthesis.getVoices();
+            const enVoice = voices.find(v => v.lang.startsWith('en-'));
+            if (enVoice) {
+                utterance.voice = enVoice;
+            }
+
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Seu navegador não suporta áudio nativo. Tente usar o Google Chrome.");
+        }
+    }
+
+    // Carrega as vozes (necessário para alguns navegadores)
+    window.speechSynthesis.onvoiceschanged = () => {
+        window.speechSynthesis.getVoices();
+    };
+</script>
+
+</body>
+</html>
